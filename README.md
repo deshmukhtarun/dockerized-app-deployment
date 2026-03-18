@@ -10,6 +10,7 @@ and deployed using Docker and Docker Compose.
 - Stack: Python 3.11 + Flask + Nginx
 
 ## Project Structure
+````
 dockerized-app-deployment/
 ├── app/
 │   ├── app.py              # Flask application
@@ -19,6 +20,7 @@ dockerized-app-deployment/
 ├── .dockerignore           # Files excluded from build
 ├── README.md               # Project documentation
 └── troubleshooting-log.md  # Issues and resolutions
+````
 
 ## What Was Built
 - Flask web application containerized with Docker
